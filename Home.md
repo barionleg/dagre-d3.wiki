@@ -1,0 +1,69 @@
+Welcome to the dagre-d3 wiki!
+
+Dagre-d3 is a [D3](http://d3js.org/)-based renderer for [dagre](https://github.com/dagrejs/dagre).
+
+Table of Contents
+[Demos](https://github.com/dagrejs/dagre-d3/wiki#demos)
+[Installing](https://github.com/dagrejs/dagre-d3/wiki#installing)
+[NPM Install](https://github.com/dagrejs/dagre-d3/wiki#npm-install)
+[Bower Install](https://github.com/dagrejs/dagre-d3/wiki#bower-install)
+[Browser Scripts](https://github.com/dagrejs/dagre-d3/wiki#browser-scripts)
+[Source Build](https://github.com/dagrejs/dagre-d3/wiki#source-build)
+[Bug Tracking](https://github.com/dagrejs/dagre/issues)
+[Contributing](https://github.com/dagrejs/dagre-d3/wiki/Contributing)
+[License](https://github.com/dagrejs/dagre-d3/wiki#license)
+Demos
+Try our [interactive demo](https://dagrejs.github.io/project/dagre-d3/latest/demo/interactive-demo.html)!
+
+Or some of our other examples:
+
+[Sentence Tokenization](https://dagrejs.github.io/project/dagre-d3/latest/demo/sentence-tokenization.html)
+[TCP State Diagram](https://dagrejs.github.io/project/dagre-d3/latest/demo/tcp-state-diagram.html)
+[ETL Visualization](https://dagrejs.github.io/project/dagre-d3/latest/demo/etl-status.html)
+[Style Attributes](https://dagrejs.github.io/project/dagre-d3/latest/demo/style-attrs.html)
+[Built-in Shapes](https://dagrejs.github.io/project/dagre-d3/latest/demo/shapes)
+[Built-in Arrows](https://dagrejs.github.io/project/dagre-d3/latest/demo/arrows.html)
+[User-defined Shapes and Arrows](https://dagrejs.github.io/project/dagre-d3/latest/demo/user-defined.html)
+[Tooltip on Hover](https://dagrejs.github.io/project/dagre-d3/latest/demo/hover.html)
+[Graph Story Board](https://dagrejs.github.io/project/dagre-d3/latest/demo/graph-story-board.html)
+[Clusters](https://dagrejs.github.io/project/dagre-d3/latest/demo/clusters.html) experimental
+Installing
+NPM Install
+Before installing this library you need to install the [npm package manager](http://npmjs.org/).
+
+To get dagre-d3 from npm, use:
+
+$ npm install dagre-d3
+Bower Install
+You can install dagre-d3 with bower using the following command:
+
+$ bower install dagre-d3
+then, include the dependencies in the correct order in your HTML file:
+
+<script src="bower_components/lodash/lodash.js"></script>
+<script src="bower_components/graphlib/dist/graphlib.core.js"></script>
+<script src="bower_components/dagre/dist/dagre.core.js"></script>
+<script src="bower_components/dagre-d3/dist/dagre-d3.core.js"></script>
+Browser Scripts
+You can get the latest browser-ready scripts:
+
+[dagre-d3.js](https://dagrejs.github.io/project/dagre-d3/latest/dagre-d3.js)
+[dagre-d3.min.js](https://dagrejs.github.io/project/dagre-d3/latest/dagre-d3.min.js)
+You can also get the scripts for a particular version. For example, to get v0.3.0:
+
+[dagre-d3.js](http://dagrejs.github.io/project/dagre-d3/v0.3.0/dagre-d3.js)
+[dagre-d3.min.js](http://dagrejs.github.io/project/dagre-d3/v0.3.0/dagre-d3.min.js)
+Look at the [releases page](https://github.com/dagrejs/dagre-d3/releases) to find a list of versions.
+
+Source Build
+Before building this library you need to install the [npm package manager](http://npmjs.org/).
+
+Check out this project and run this command from the root of the project:
+
+$ make dist
+This will generate dagre-d3.js and dagre-d3.min.js in the dist directory of the project.
+
+License
+Dagre-d3 is licensed under the terms of the MIT License. See [LICENSE](https://github.com/dagrejs/dagre-d3/blob/master/LICENSE) for details.
+
+t6y
