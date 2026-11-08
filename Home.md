@@ -1,4 +1,5 @@
-Welcome to the dagre-d3 wiki!
+[Welcome to the dagre-d3 wiki!](https://github.com/barionleg/dagre-d3/wiki/Home/)
+
 
 Dagre-d3 is a [D3](http://d3js.org/)-based renderer for [dagre](https://github.com/dagrejs/dagre).
 
